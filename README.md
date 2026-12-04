@@ -1,53 +1,178 @@
- <h1 align="center"><img height="30" width="40" src="https://raw.githubusercontent.com/blackcater/blackcater/main/images/Hi.gif"/> Hi there, I'm Kumo <img src="https://media.tenor.com/images/2adfe94e69139f3e22623b61d375a7a7/tenor.gif" width="30" height="30"></h1>
+ <div align="center">
 
-<p align="center">
-  <a href="https://github.com/kumo0007/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?lines=Hi!%20I%20am%20;Full-stack%20web%20developer%20👨🏻‍💻&font=Fira%20Code&center=true&width=440&height=45&color=%230B46B4&vCenter=true&size=22&pause=1000">
-  </a>
+# 👋 Hey, I'm Kumo
+
+### Senior Full-Stack & 3D WebGL Developer
+
+<img src="https://readme-typing-svg.demolab.com/?lines=Building+Digital+Experiences;Full-Stack+Web+Developer;3D+WebGL+%26+Interactive+Graphics;Exploring+AI+%26+Modern+Web+Technologies&font=Fira+Code&center=true&width=600&height=50&color=00D9FF&vCenter=true&size=22&pause=1000" />
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=kumo-muthusamy&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" />
 </p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=kumo-muthusamy&label=Profile%20views&color=0e75b6&style=flat" alt="kumo-muthusamy"/>
-</p>
+<a href="https://linkedin.com/in/kumo-muthusamy">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/kumo0007">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-<img align="center" width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png"/>
+</div>
 
-<img align="right" width="370" height="290" src="https://img.etimg.com/thumb/msid-84146083,width-1015,height-761,imgsize-638053,resizemode-8/prime/technology-and-startups/booting-up-developer-economy-how-tech-startups-are-helping-coders-build-and-test-software-faster.jpg"/>
+---
 
-## 💫 About Me
+<img align="right" width="350" src="https://img.etimg.com/thumb/msid-84146083,width-1015,height-761,imgsize-638053,resizemode-8/prime/technology-and-startups/booting-up-developer-economy-how-tech-startups-are-helping-coders-build-and-test-software-faster.jpg" />
 
-🔭 Senior 3D WebGL Developer with 7+ years of experience building interactive browser-based 3D applications and real-time visual experiences.
+## 🚀 About Me
 
-Strong expertise in WebGL, Three.js, Babylon.js, and modern frontend frameworks such as React and Next.js.
+I'm Kumo, a developer passionate about building modern digital products, immersive 3D experiences, and scalable web applications.
 
-Experienced in product visualization, interactive 3D platforms, and performance-critical rendering pipelines.
+- 💻 Senior Full-Stack & 3D WebGL Developer
+- 🎯 7+ years of development experience
+- 🌐 Specialized in interactive 3D web applications
+- 🎨 Passionate about UI/UX and creative development
+- ⚡ Focused on performance, scalability, and clean architecture
+- 🤖 Interested in AI-powered applications and integrations
 
-Focused on realistic rendering, GPU optimization, and delivering stable 3D experiences across desktop and mobile devices.
-
-💬 Ask me about Technology, Web Development, 3D Graphics, and AI.
+**My philosophy:** Build things that look beautiful, work flawlessly, and solve real problems.
 
 <br clear="right"/>
 
-## 🌐 Socials
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kumo-muthusamy)
+## 🛠️ Tech Arsenal
 
-## 💻 Tech Stack
+### Frontend & Web Development
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Github Pages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white)
-![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Adobe
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vite,bootstrap" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,java" />
+</p>
+
+### 3D & Creative Technologies
+
+<p>
+<img src="https://skillicons.dev/icons?i=threejs,blender,figma,ps,ai,ae" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,postman,netlify,vscode" />
+</p>
+
+---
+
+## 💎 What I Build
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌐 Full-Stack Applications
+
+Scalable web applications with modern frontend architecture, backend APIs, and database integration.
+
+</td>
+<td width="50%">
+
+### 🎮 3D Web Experiences
+
+Interactive 3D environments, product visualization, WebGL applications, and real-time rendering.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### 🤖 AI Integrations
+
+AI-powered features, intelligent automation, and modern application integrations.
+
+</td>
+<td width="50%">
+
+### 🎨 Creative Interfaces
+
+Modern UI/UX, responsive layouts, interactive components, and visually engaging experiences.
+
+</td>
+</tr>
+</table>
+
+---
+
+## 📌 Featured Repositories
+
+<div align="center">
+
+<a href="https://github.com/kumo0007/KUMO-project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kumo0007&repo=KUMO-project&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/kumo0007/KUMO-3D">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kumo0007&repo=KUMO-3D&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/kumo0007/clothing-background">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kumo0007&repo=clothing-background&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/kumo0007/shoes-project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=kumo0007&repo=shoes-project&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kumo-muthusamy&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=kumo-muthusamy&theme=tokyonight&hide_border=true" />
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kumo-muthusamy&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=kumo-muthusamy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+### Have an interesting project or idea?
+
+I'm always interested in connecting with developers, creators, and people building something interesting.
+
+<a href="https://linkedin.com/in/kumo-muthusamy">
+  <img src="https://img.shields.io/badge/Let's_Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/kumo0007">
+  <img src="https://img.shields.io/badge/Explore_My_Work-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**💻 Code. Create. Innovate. Repeat.**
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%" />
+
+<sub>Designed with passion by Kumo © 2026</sub>
+
+</div>
