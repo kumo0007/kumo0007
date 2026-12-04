@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/kumo-hero.gif" width="100%" alt="Animated neon Kumo developer banner" />
+<img src="./assets/Neon_Kumo_smooth_slow.gif" width="100%" alt="Animated neon Kumo developer banner" />
 
 <br/>
 
